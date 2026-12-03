@@ -2,7 +2,7 @@
 
 ## Install
 
-1. Download `Proxya_1.1.0_x64-setup.exe` from
+1. Download `Proxya_1.2.0_x64-setup.exe` from
    [Releases](https://github.com/ProxyaAnty/Proxya-Desktop/releases/latest) and
    verify its SHA-256 against the value published with the release.
 2. Run the installer. It installs for the whole machine, into

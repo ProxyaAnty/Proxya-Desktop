@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0
+
+- Residential Pro: a Pro card in Account and a generator with country, city
+  and internet provider from the Pro catalogue, the Premium pool and Skip ISP
+  options, and one address or rotation (SOCKS5, port 12345, no UDP).
+- The residential generator offers the cities of the chosen country. Choosing
+  a city turns UDP off, which can be turned back on.
+- The City and Provider rows are shown from the start, dimmed until a country
+  is chosen, so the form no longer shifts. "Any" no longer appears twice in
+  the country and city lists.
+- A scroll bar appearing in a list or sheet no longer shifts its content.
+
 ## 1.1.0
 
 - Masking now also splits the site name inside the stream (the TLS server name,
