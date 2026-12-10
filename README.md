@@ -51,11 +51,10 @@ Download the latest version from
 | Platform | Download | Installation guide |
 | --- | --- | --- |
 | Windows x64 | [![Download the Windows installer](https://img.shields.io/badge/Download-Windows%20installer-0078D4?style=for-the-badge)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/download/v1.2.0/Proxya_1.2.0_x64-setup.exe)<br><sub>`Proxya_1.2.0_x64-setup.exe`</sub> | [Windows installation](docs/windows-installation.md) |
-| macOS Apple Silicon | [![Download the macOS disk image](https://img.shields.io/badge/Download-macOS%20.dmg-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/download/v1.2.0/Proxya-macos-arm64.dmg)<br><sub>`Proxya-macos-arm64.dmg`, or the [`.tar.gz` archive](https://github.com/ProxyaAnty/Proxya-Desktop/releases/download/v1.2.0/Proxya-macos-arm64.tar.gz)</sub> | [macOS installation](docs/mac-installation.md), [Russian guide](docs/mac-установка.md) |
+| macOS Apple Silicon | [![Download on the Mac App Store](https://img.shields.io/badge/Download%20on%20the-Mac%20App%20Store-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac) | Installed from the Mac App Store |
 
 SHA-256 checksums are included with each release. The Windows installer is
-not Authenticode signed. The macOS app is ad-hoc signed and is not notarized;
-its installation guide covers the required Gatekeeper steps.
+not Authenticode signed.
 
 ## Generate residential proxies in the app
 
