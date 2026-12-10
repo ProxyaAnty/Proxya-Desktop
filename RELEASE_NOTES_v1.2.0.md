@@ -21,7 +21,7 @@
 | Platform | Download | Installation guide |
 | --- | --- | --- |
 | Windows x64 | [![Download the Windows installer](https://img.shields.io/badge/Download-Windows%20installer-0078D4?style=for-the-badge)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/download/v1.2.0/Proxya_1.2.0_x64-setup.exe)<br><sub>`Proxya_1.2.0_x64-setup.exe`</sub> | [Windows guide](https://github.com/ProxyaAnty/Proxya-Desktop/blob/main/docs/windows-installation.md) |
-| macOS Apple Silicon | [![Download on the Mac App Store](https://img.shields.io/badge/Download%20on%20the-Mac%20App%20Store-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac) | Installed from the Mac App Store |
+| macOS | [![Download on the Mac App Store](https://img.shields.io/badge/Download%20on%20the-Mac%20App%20Store-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac) | Installed from the Mac App Store |
 
 The Windows installer is not Authenticode signed. Follow the Windows guide if
 the operating system blocks the download. Installing over 1.1.0 or 1.0.0 keeps your proxies
@@ -37,15 +37,8 @@ Windows PowerShell:
 Get-FileHash .\Proxya_1.2.0_x64-setup.exe -Algorithm SHA256
 ```
 
-macOS Terminal:
-
-```bash
-shasum -a 256 Proxya-macos-arm64.tar.gz
-```
-
 ## Platform limitations
 
 - The kill switch is available on Windows only.
-- The macOS build supports Apple Silicon. Intel Macs are not supported.
 - IPv6 is disabled by default and requires a proxy with IPv6 support.
 - Beside another VPN, use system proxy mode.

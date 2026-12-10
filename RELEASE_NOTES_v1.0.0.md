@@ -21,11 +21,10 @@ TUN tunneling, split tunneling and residential proxy generation.
 | Platform | Asset | Installation guide |
 | --- | --- | --- |
 | Windows x64 | `Proxya_1.0.0_x64-setup.exe` | [Windows guide](https://github.com/ProxyaAnty/Proxya-Desktop/blob/main/docs/windows-installation.md) |
-| macOS Apple Silicon | `Proxya-macos-arm64.tar.gz` | [macOS guide](https://github.com/ProxyaAnty/Proxya-Desktop/blob/main/docs/mac-installation.md), [Russian guide](https://github.com/ProxyaAnty/Proxya-Desktop/blob/main/docs/mac-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0.md) |
+| macOS | [Mac App Store](https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac) | Installed from the Mac App Store |
 
-The Windows installer is not Authenticode signed. The macOS app is ad-hoc
-signed and is not notarized. Follow the relevant installation guide if the
-operating system blocks the download.
+The Windows installer is not Authenticode signed. Follow the Windows guide if
+the operating system blocks the download.
 
 ## Verify your download
 
@@ -37,16 +36,9 @@ Windows PowerShell:
 Get-FileHash .\Proxya_1.0.0_x64-setup.exe -Algorithm SHA256
 ```
 
-macOS Terminal:
-
-```bash
-shasum -a 256 Proxya-macos-arm64.tar.gz
-```
-
 ## Platform limitations
 
 - The kill switch is available on Windows only.
-- The macOS build supports Apple Silicon; Intel Macs are not supported.
 - IPv6 is disabled by default and requires a proxy with IPv6 support.
 - Another VPN may conflict with tunnel routing or DNS. Use system proxy mode
   with compatible applications when running alongside a VPN.

@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong><a href="https://github.com/ProxyaAnty/Proxya-Desktop/releases/latest">Download Proxya Desktop</a></strong><br>
-  Windows x64, macOS Apple Silicon
+  Windows x64, macOS on the <a href="https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac">Mac App Store</a>
 </p>
 
 **Proxya Desktop is a SOCKS5 and HTTP proxy client for Windows and macOS.**
@@ -16,7 +16,7 @@ and website, and generate residential proxies directly in the app.
 Use proxies from [Proxya](https://proxya.co) or another provider. A Proxya
 account is optional when adding your own proxies.
 
-[![Platforms](https://img.shields.io/badge/platforms-Windows%20x64%20%7C%20macOS%20arm64-444)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/latest)
+[![Platforms](https://img.shields.io/badge/platforms-Windows%20x64%20%7C%20macOS-444)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/latest)
 [![License: MIT docs](https://img.shields.io/badge/docs%20license-MIT-2ea44f)](LICENSE)
 
 ## Features
@@ -51,7 +51,7 @@ Download the latest version from
 | Platform | Download | Installation guide |
 | --- | --- | --- |
 | Windows x64 | [![Download the Windows installer](https://img.shields.io/badge/Download-Windows%20installer-0078D4?style=for-the-badge)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/download/v1.2.0/Proxya_1.2.0_x64-setup.exe)<br><sub>`Proxya_1.2.0_x64-setup.exe`</sub> | [Windows installation](docs/windows-installation.md) |
-| macOS Apple Silicon | [![Download on the Mac App Store](https://img.shields.io/badge/Download%20on%20the-Mac%20App%20Store-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac) | Installed from the Mac App Store |
+| macOS | [![Download on the Mac App Store](https://img.shields.io/badge/Download%20on%20the-Mac%20App%20Store-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac) | Installed from the Mac App Store |
 
 SHA-256 checksums are included with each release. The Windows installer is
 not Authenticode signed.
@@ -137,8 +137,8 @@ Results describe that test and depend on the network and filtering method.
 
 ## Platform support and limitations
 
-- The kill switch is available on Windows. It is not available on macOS.
-- The macOS build supports Apple Silicon. Intel Macs are not supported.
+- The macOS version is installed from the Mac App Store and requires macOS 14
+  or later.
 - IPv6 is disabled by default. Enable it only if your proxy supports IPv6.
 - Another VPN may take precedence over the tunnel. On Windows, Proxya checks
   which adapter carries the traffic after connecting, and if another VPN does,
