@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.3.0
+
+- Games, calls and other UDP traffic. Applications now share a few UDP
+  connections to the proxy instead of opening one for every socket. In our test
+  a program with 250 sockets added 232 connections in 1.2.0 and 2 in 1.3.0,
+  and half of the answers arrived within about 70 ms instead of 267 ms.
+- Direct connections between players and callers. A socket keeps the same
+  external port for all its peers, and several STUN servers can be asked from
+  one socket. In 1.2.0 only the first of them answered.
+- Masking chooses the method itself. The app tries several ways of splitting
+  the handshake and the site name, and remembers what worked for each site.
+  Sites that do not accept split data, such as rambler.ru, now open with masking
+  on.
+- Networks that silence proxies. If a proxy does not answer the first check,
+  the app asks it again through masking before reporting a failure.
+- Connect button. The ring and the icon light up smoothly, at the frame rate
+  of the display.
+- DNS. The default option is now called Proxy DNS. It works as before.
+
 ## 1.2.0
 
 - Residential Pro: a Pro card in Account and a generator with country, city

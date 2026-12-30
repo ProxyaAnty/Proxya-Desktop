@@ -50,7 +50,7 @@ Download the latest version from
 
 | Platform | Download | Installation guide |
 | --- | --- | --- |
-| Windows x64 | [![Download the Windows installer](https://img.shields.io/badge/Download-Windows%20installer-0078D4?style=for-the-badge)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/download/v1.2.0/Proxya_1.2.0_x64-setup.exe)<br><sub>`Proxya_1.2.0_x64-setup.exe`</sub> | [Windows installation](docs/windows-installation.md) |
+| Windows x64 | [![Download the Windows installer](https://img.shields.io/badge/Download-Windows%20installer-0078D4?style=for-the-badge)](https://github.com/ProxyaAnty/Proxya-Desktop/releases/download/v1.3.0/Proxya_1.3.0_x64-setup.exe)<br><sub>`Proxya_1.3.0_x64-setup.exe`</sub> | [Windows installation](docs/windows-installation.md) |
 | macOS | [![Download on the Mac App Store](https://img.shields.io/badge/Download%20on%20the-Mac%20App%20Store-1d1d1f?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/proxya-socks5-http-utility/id6826141205?platform=mac) | Installed from the Mac App Store |
 
 SHA-256 checksums are included with each release. The Windows installer is
@@ -96,9 +96,19 @@ The service checks the proxy before connecting. If UDP relay is unavailable,
 UDP is blocked within the tunnel's routing scope. System proxy mode does not
 provide UDP tunneling.
 
+### Games, calls and other UDP traffic
+
+In tunnel mode with a SOCKS5 proxy that supports UDP, applications share a small
+number of UDP connections to the proxy instead of opening one for every socket.
+A program that queries hundreds of servers at once does not use up the
+connections of the proxy or the router. Each socket keeps the same external port
+for all its peers, which direct connections between players and callers rely on.
+
+HTTP proxies and Residential Pro do not carry UDP.
+
 ## DNS and connection protection
 
-With **Resolved by the proxy**, the default, the proxy resolves destination
+With **Proxy DNS**, the default, the proxy resolves destination
 names. The name travels in the proxy handshake, and masking splits it so that
 no single packet carries it whole. Selecting Cloudflare, Google, Quad9 or
 AdGuard enables DNS over HTTPS through the proxy instead. That adds a lookup
@@ -120,6 +130,9 @@ packet carries either of them whole.
 The greeting, sign-in and request are sent together without waiting for each
 reply, so a connection opens about 0.4 s faster than without masking. Proxies
 that need the step-by-step exchange are detected automatically.
+
+If a site does not answer, the app tries other ways of splitting the same
+data, then opens the site without splitting, and remembers what worked for it.
 
 Masking does not encrypt the proxy connection or prevent inspection of a
 reassembled stream.
